@@ -527,7 +527,7 @@ interface FontData {
 <div algorithm>
 The <dfn attribute>postscriptName</dfn> getter steps are:
 
-1. Let |postscriptName| be [=/this=]'s [=font representation/PostScript name=].
+1. Let |postscriptName| be [=/this=]'s associated [=/font representation=]'s [=font representation/PostScript name=].
 1. Assert: |postscriptName| is a [=/valid PostScript name=].
 1. Return |postscriptName|.
 
